@@ -8,7 +8,7 @@ The unchanged default password is a concrete image everyone recognises
 from their own router, and the timing makes the cruelty deliberate.
 Revised once: "to remember" faked an accident, so the final line states
 the motive outright with "because" and ends on the quoted punch word.
-72 of 180 characters.
+70 of 180 characters.
 """
 
 import os
